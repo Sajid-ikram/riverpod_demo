@@ -1,4 +1,4 @@
-# finz
+riverpod demo
 
 A new Flutter project.
 
